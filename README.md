@@ -1,5 +1,8 @@
 # AppSigner
 
+中文说明：[README.zh-CN.md](README.zh-CN.md)
+
+
 A small macOS app that clears quarantine attributes and ad-hoc signs an application you choose.
 
 ## What it does
